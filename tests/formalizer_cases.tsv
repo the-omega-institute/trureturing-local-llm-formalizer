@@ -1,0 +1,6 @@
+case	lean_exit	audit	exit
+accepted	0	empty	0
+compile_error	1	missing	1
+wrong_declaration	0	missing	1
+forbidden_axiom	0	forbidden	1
+replay_error	1	missing	1
